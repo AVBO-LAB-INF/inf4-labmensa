@@ -1,0 +1,8 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLPackage</id><coordinates><x>70</x><y>50</y><w>520</w><h>300</h></coordinates><panel_attributes>it.avbo.mensa
+--
+bg=white</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLPackage</id><coordinates><x>90</x><y>90</y><w>210</w><h>90</h></coordinates><panel_attributes>serv.menu
+--
+bg=yellow</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLPackage</id><coordinates><x>360</x><y>90</y><w>210</w><h>90</h></coordinates><panel_attributes>serv.prenotazioni
+--
+bg=yellow</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLPackage</id><coordinates><x>230</x><y>240</y><w>210</w><h>90</h></coordinates><panel_attributes>model
+bg=yellow</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>430</x><y>170</y><w>80</w><h>140</h></coordinates><panel_attributes>lt=&lt;.</panel_attributes><additional_attributes>10;120;60;120;60;10</additional_attributes></element><element><id>Relation</id><coordinates><x>170</x><y>170</y><w>80</w><h>140</h></coordinates><panel_attributes>lt=&lt;.</panel_attributes><additional_attributes>60;120;10;120;10;10</additional_attributes></element></diagram>
