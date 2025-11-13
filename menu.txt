@@ -1,0 +1,6 @@
+P01;Gnocchi al ragù;4.50;Gnocchi di patate con ragù alla bolognese
+P02;Trofie al pesto;4.20;Pasta fresca con pesto alla genovese senz'aglio
+P03;Minestrone di verdure;3.80;Zuppa di stagione con verdure fresche
+P04;Petto di pollo alla griglia;5.00;Servito con contorno di insalata mista
+P05;Insalata di ceci;3.50;Insalata fredda con ceci, pomodorini e mais
+
